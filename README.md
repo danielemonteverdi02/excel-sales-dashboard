@@ -59,7 +59,6 @@ I filtri permettono di modificare dinamicamente tutte le principali visualizzazi
 - Slicer / Segmentazioni dati
 - Timeline e filtri temporali
 - KPI e metriche
-- Formattazione condizionale e personalizzazione grafica
 - Dashboard design
 - Analisi e aggregazione dei dati
 
